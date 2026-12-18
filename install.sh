@@ -22,7 +22,7 @@ tmp=$(mktemp -d)
 trap 'rm -rf "$tmp"' EXIT INT TERM
 
 url=$(curl -fsSL "https://api.github.com/repos/$REPO/releases/latest" 2>/dev/null |
-    grep -o "\"browser_download_url\": *\"[^\"]*$ZIP_NAME\"" |
+    grep -o "\"browser_download_url\": *\"[^\"]*\.shell-extension\.zip\"" |
     head -n 1 | sed 's/.*"\(https[^"]*\)"/\1/') || true
 
 if [ -n "$url" ]; then
