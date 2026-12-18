@@ -1,0 +1,10 @@
+{
+  "uuid": "sound-master@wfpaisa",
+  "name": "Sound Master",
+  "description": "Rename and hide audio devices right from the Quick Settings sound menus, and control HushMic noise suppression: strength, voice volume and an A/B recording test. Optionally keeps the rear microphone selected when headphones are plugged in.",
+  "shell-version": ["51"],
+  "url": "https://github.com/wfpaisa/sound-master",
+  "settings-schema": "org.gnome.shell.extensions.sound-master",
+  "gettext-domain": "sound-master@wfpaisa",
+  "version-name": "1.0.0"
+}

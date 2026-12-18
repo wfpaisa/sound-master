@@ -1,0 +1,296 @@
+# German translation for Sound Master.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: sound-master\n"
+"Report-Msgid-Bugs-To: https://github.com/wfpaisa/sound-master/issues\n"
+"POT-Creation-Date: 2026-12-18 15:56-0500\n"
+"Language: de\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: extension.js:31
+msgid "No boost"
+msgstr "Keine Verstärkung"
+
+#: extension.js:31
+msgid "A little louder"
+msgstr "Etwas lauter"
+
+#: extension.js:31
+msgid "Louder"
+msgstr "Lauter"
+
+#: extension.js:31
+msgid "Much louder"
+msgstr "Viel lauter"
+
+#: extension.js:31
+msgid "Maximum"
+msgstr "Maximum"
+
+#: extension.js:79
+msgid "Rename device"
+msgstr "Gerät umbenennen"
+
+#: extension.js:80
+#, javascript-format
+msgid "Original name: %s"
+msgstr "Ursprünglicher Name: %s"
+
+#: extension.js:91
+msgid "Leave the field empty or press Reset to go back to the original name."
+msgstr ""
+"Lassen Sie das Feld leer oder klicken Sie auf Zurücksetzen, um den "
+"ursprünglichen Namen wiederherzustellen."
+
+#: extension.js:98
+msgid "Cancel"
+msgstr "Abbrechen"
+
+#: extension.js:99
+msgid "Reset"
+msgstr "Zurücksetzen"
+
+#: extension.js:100
+msgid "Save"
+msgstr "Speichern"
+
+#: extension.js:151
+msgid "Rename"
+msgstr "Umbenennen"
+
+#: extension.js:153
+msgid "Hide or show"
+msgstr "Aus- oder einblenden"
+
+#: extension.js:248
+msgid "Edit devices"
+msgstr "Geräte bearbeiten"
+
+#: extension.js:458
+msgid "Gentle"
+msgstr "Sanft"
+
+#: extension.js:458
+msgid "Medium"
+msgstr "Mittel"
+
+#: extension.js:458
+msgid "Normal"
+msgstr "Normal"
+
+#: extension.js:458
+msgid "Strong"
+msgstr "Stark"
+
+#: extension.js:458
+msgid "Very strong"
+msgstr "Sehr stark"
+
+#: extension.js:465 extension.js:476 extension.js:601
+msgid "Noise filter"
+msgstr "Rauschfilter"
+
+#: extension.js:479 extension.js:588
+msgid "Strength"
+msgstr "Stärke"
+
+#: extension.js:490
+msgid "Voice volume"
+msgstr "Stimmlautstärke"
+
+#: extension.js:503
+msgid "Test the filter"
+msgstr "Filter testen"
+
+#: extension.js:505
+msgid ""
+"Records your voice with and without the filter at the same time, plays both "
+"and compares the noise."
+msgstr ""
+"Nimmt Ihre Stimme gleichzeitig mit und ohne Filter auf, spielt beide ab und "
+"vergleicht das Rauschen."
+
+#: extension.js:506
+msgid "Stop"
+msgstr "Stopp"
+
+#: extension.js:510
+#, javascript-format
+msgid "Record %d seconds"
+msgstr "%d Sekunden aufnehmen"
+
+#: extension.js:516
+msgid "Replay the comparison"
+msgstr "Vergleich erneut abspielen"
+
+#: extension.js:517
+msgid "Play without filter only"
+msgstr "Nur ohne Filter anhören"
+
+#: extension.js:518
+msgid "Play with filter only"
+msgstr "Nur mit Filter anhören"
+
+#: extension.js:528
+msgid "Options"
+msgstr "Optionen"
+
+#: extension.js:529
+msgid "Always use the rear mic"
+msgstr "Immer das hintere Mikrofon verwenden"
+
+#: extension.js:534
+msgid ""
+"If plugging in headphones makes the system switch to the front mic, it "
+"switches back to the rear one."
+msgstr ""
+"Wechselt das System beim Anschließen von Kopfhörern zum vorderen Mikrofon, "
+"wird zurück zum hinteren gewechselt."
+
+#: extension.js:535
+msgid "Show microphone slider"
+msgstr "Mikrofonregler anzeigen"
+
+#: extension.js:540
+msgid ""
+"Keeps the microphone volume slider visible at the top, even when no app is "
+"recording."
+msgstr ""
+"Hält den Mikrofon-Lautstärkeregler oben sichtbar, auch wenn keine App "
+"aufnimmt."
+
+#: extension.js:548
+msgid "Sound Settings"
+msgstr "Audio-Einstellungen"
+
+#: extension.js:571
+msgid "Stop and compare"
+msgstr "Stoppen und vergleichen"
+
+#: extension.js:571
+msgid "Stop playback"
+msgstr "Wiedergabe stoppen"
+
+#: extension.js:582
+#, javascript-format
+msgid "Voice volume: +%d dB"
+msgstr "Stimmlautstärke: +%d dB"
+
+#: extension.js:588
+#, javascript-format
+msgid "Strength: %s"
+msgstr "Stärke: %s"
+
+#: extension.js:594
+msgid "HushMic not installed"
+msgstr "HushMic nicht installiert"
+
+#: extension.js:596
+msgid "Off"
+msgstr "Aus"
+
+#: extension.js:598
+msgid "Starting…"
+msgstr "Wird gestartet …"
+
+#: extension.js:600
+msgid "On"
+msgstr "An"
+
+#: extension.js:602
+#, javascript-format
+msgid "Input: %s"
+msgstr "Eingang: %s"
+
+#: extension.js:877
+#, javascript-format
+msgid "Could not start HushMic: %s"
+msgstr "HushMic konnte nicht gestartet werden: %s"
+
+#: extension.js:893
+msgid "HushMic is not installed"
+msgstr "HushMic ist nicht installiert"
+
+#: extension.js:901
+msgid "HushMic did not create its virtual microphone"
+msgstr "HushMic hat sein virtuelles Mikrofon nicht erstellt"
+
+#: extension.js:926
+#, javascript-format
+msgid "HushMic rejected %d dB: %s"
+msgstr "HushMic hat %d dB abgelehnt: %s"
+
+#: tester.js:140
+msgid "Preparing the filter…"
+msgstr "Filter wird vorbereitet …"
+
+#: tester.js:146
+msgid "The physical microphone configured in HushMic was not found"
+msgstr "Das in HushMic eingestellte physische Mikrofon wurde nicht gefunden"
+
+#: tester.js:164
+#, javascript-format
+msgid "Recording: speak normally (%d s)"
+msgstr "Aufnahme: sprechen Sie normal (%d s)"
+
+#: tester.js:172 tester.js:207 tester.js:224 tester.js:240
+msgid "Filter test"
+msgstr "Filtertest"
+
+#: tester.js:192
+msgid "Playing: without filter"
+msgstr "Wiedergabe: ohne Filter"
+
+#: tester.js:193
+msgid "Playing: with filter"
+msgstr "Wiedergabe: mit Filter"
+
+#: tester.js:224
+msgid "The recording is too short to measure."
+msgstr "Die Aufnahme ist zu kurz zum Messen."
+
+#: tester.js:231
+msgid "Your voice was not heard. Repeat the test while speaking."
+msgstr ""
+"Ihre Stimme war nicht zu hören. Wiederholen Sie den Test und sprechen Sie "
+"dabei."
+
+#: tester.js:233
+msgid ""
+"Your voice is barely audible with the filter. Check that the right "
+"microphone is active."
+msgstr ""
+"Mit Filter ist Ihre Stimme kaum zu hören. Prüfen Sie, ob das richtige "
+"Mikrofon aktiv ist."
+
+#: tester.js:235
+msgid "The filter works."
+msgstr "Der Filter funktioniert."
+
+#: tester.js:237
+msgid ""
+"The filter removes some noise. If you still hear it, raise the strength."
+msgstr ""
+"Der Filter entfernt etwas Rauschen. Wenn Sie es noch hören, erhöhen Sie die "
+"Stärke."
+
+#: tester.js:239
+msgid ""
+"Almost no difference. The filter may not be working, or there was no noise."
+msgstr ""
+"Kaum ein Unterschied. Der Filter wirkt vielleicht nicht, oder es gab kein "
+"Rauschen."
+
+#: tester.js:242
+#, javascript-format
+msgid "Background noise: %s without filter, %s with filter (%d dB less)."
+msgstr "Hintergrundrauschen: %s ohne Filter, %s mit Filter (%d dB weniger)."
+
+#: tester.js:244
+#, javascript-format
+msgid "Voice: %s without filter, %s with filter."
+msgstr "Stimme: %s ohne Filter, %s mit Filter."

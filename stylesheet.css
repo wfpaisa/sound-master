@@ -1,0 +1,37 @@
+.sound-master-edit {
+  padding: 4px;
+  margin-left: 6px;
+  border-radius: 99px;
+}
+.sound-master-edit:hover,
+.sound-master-edit:focus {
+  background-color: rgba(255, 255, 255, 0.12);
+}
+.sound-master-edit StIcon {
+  icon-size: 14px;
+}
+.sound-master-entry {
+  width: 22em;
+  margin-top: 12px;
+}
+.sound-master-hint {
+  margin-top: 6px;
+  font-size: 0.9em;
+  color: rgba(255, 255, 255, 0.6);
+}
+.sound-master-tools {
+  spacing: 2px;
+}
+.sound-master-hidden {
+  color: rgba(255, 255, 255, 0.45);
+}
+.sound-master-note {
+  font-size: 0.85em;
+  padding-top: 0;
+  max-width: 20em;
+  color: rgba(255, 255, 255, 0.6);
+}
+
+.sound-master-edit-toggle {
+  spacing: 8px;
+}

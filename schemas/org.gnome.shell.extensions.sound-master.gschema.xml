@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <schema id="org.gnome.shell.extensions.sound-master" path="/org/gnome/shell/extensions/sound-master/">
+    <key name="custom-names" type="a{ss}">
+      <default>{}</default>
+      <summary>Custom device names</summary>
+      <description>Maps a device key (direction:card:port) to the name shown in the menus.</description>
+    </key>
+    <key name="hidden-devices" type="as">
+      <default>[]</default>
+      <summary>Devices hidden from the menus</summary>
+    </key>
+    <key name="cards-off" type="a{ss}">
+      <default>{}</default>
+      <summary>Cards turned off by the extension</summary>
+      <description>Cards whose devices are all hidden, with the profile they had, so it can be restored.</description>
+    </key>
+    <key name="noise-enabled" type="b">
+      <default>true</default>
+      <summary>Noise suppression (HushMic) enabled</summary>
+    </key>
+    <key name="voice-gain-db" type="i">
+      <range min="0" max="12"/>
+      <default>0</default>
+      <summary>Extra voice gain after the filter, in dB</summary>
+    </key>
+    <key name="force-rear-mic" type="b">
+      <default>false</default>
+      <summary>Always use the rear microphone</summary>
+      <description>Switches back to the rear mic port and ALSA input source when the system changes them, and keeps the physical mic volume fixed.</description>
+    </key>
+    <key name="raw-mic-volume" type="i">
+      <range min="5" max="100"/>
+      <default>36</default>
+      <summary>Fixed volume (%) of the physical microphone that feeds HushMic</summary>
+    </key>
+    <key name="alsa-card" type="s">
+      <default>'PCH'</default>
+      <summary>ALSA card with the "Input Source" selector</summary>
+    </key>
+    <key name="always-show-input" type="b">
+      <default>false</default>
+      <summary>Always show the microphone slider in Quick Settings</summary>
+    </key>
+  </schema>
+</schemalist>
